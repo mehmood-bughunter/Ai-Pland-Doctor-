@@ -1,0 +1,5 @@
+{
+  "name": "AI Plant Doctor",
+  "description": "Upload a photo of your plant and get an AI-powered diagnosis, including plant species, health status, potential problems, and care tips.",
+  "requestFramePermissions": []
+}
